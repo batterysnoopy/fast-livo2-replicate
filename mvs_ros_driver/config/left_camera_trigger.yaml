@@ -1,0 +1,51 @@
+%YAML:1.0
+
+#--------------------------------------------------------------------------------------------
+# Camera Parameters. Adjust them!
+#--------------------------------------------------------------------------------------------
+SerialNumber: "DA7753467" # Not needed for single camera. Specify serial number for multiple cameras. 
+TopicName: "left_camera/image"
+
+
+width: 1224
+
+height: 1024
+
+Offset_x: 0
+
+Offset_y: 0
+
+FrameRateEnable: true
+FrameRate: 10
+
+ExposureTime: 107590 # us
+
+GammaEnable: true
+Gamma: 0.7  # min: 0   max: 17.0166
+GainAuto: 2 # Gain Auto, 0 stands for Off, 1 stands for Once, 2 stands for Continues
+GammaSelector: 1 # 0 stands for user, 1 stands for sRGB
+
+
+SaturationEnable: false
+Saturation: 128
+
+
+TriggerEnable: 1 # 0 stands for Off, 1 stands for On
+TriggerSource: 0
+
+#ExposureAutoMode: 0 # 0 stands for Off, 1 stands for Once, 2 stands for Continues
+#
+
+#ExposureAutoMode: 2        # Continuous auto exposure
+#GainAuto: 2                # Continuous auto gain
+#ExposureTime: 0            # (Ignored in auto mode)
+
+
+#image_scale: 1 # 1 0.5
+
+#Gain: 10 # min: 0   max: 17.0166
+
+#
+# GammaEnable: 1
+
+PixelFormat: 0 # 0: RGB8, 1: BayerRG8, 2: BayerRG12Packed, 3: BayerGB12Packed, 4: BayerGB8
